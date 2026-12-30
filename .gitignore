@@ -1,0 +1,16 @@
+# Datos personales: nunca van al repositorio
+datos/
+salida/
+mis_datos*/
+config.yaml
+correcciones_*.yaml
+Timeline*.json
+viajes_*.json
+verificacion_*
+*.mp4
+*.zip
+# Se descargan o se generan solos
+bmx/
+cities.json
+*.ttf
+__pycache__/

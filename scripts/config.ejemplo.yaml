@@ -1,0 +1,15 @@
+# Copia este archivo como config.yaml. Solo "año" es obligatorio.
+año: 2027
+zona_horaria: America/Costa_Rica        # sin esto se usa UTC y las fechas pueden salir corridas
+titulo: "My Travel Timeline {año}"
+duracion_s: 28                          # entre 28 y 30
+idioma_textos: en                       # en | es
+carpeta_datos: datos                    # aquí van todos los Timeline*.json: uno o muchos, con cualquier nombre
+carpeta_salida: salida
+radio_local_km: 12                      # más lejos que esto ya no es zona base
+transportes_corregidos: {moto: auto}    # auto, moto, bus, tren, a_pie, avion, bici, barco, metro, tranvia, taxi
+# nombre_base: Mi Ciudad                # si falta, se propone y se pregunta
+# casa: [lat, lon]                      # si falta, se detecta
+# capa_satelital: s2cloudless-2024_3857
+# creditos_lugares: " · Places: GeoNames (CC BY 4.0)"
+lugares: []                             # - {nombre: X, lat: 0, lon: 0, radio_km: 0.6}
